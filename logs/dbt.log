@@ -1,0 +1,199 @@
+[0m13:12:42.735565 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013BE4FFE0A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013BE62B3D00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013BE62B3F40>]}
+
+
+============================== 13:12:42.743300 | 47d114df-189c-4f0a-b782-45c29790e7a2 ==============================
+[0m13:12:42.743300 [info ] [MainThread]: Running with dbt=1.10.6
+[0m13:12:42.745300 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Кирилл\\.dbt', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m13:12:42.795304 [info ] [MainThread]: dbt version: 1.10.6
+[0m13:12:42.797305 [info ] [MainThread]: python version: 3.9.13
+[0m13:12:42.799301 [info ] [MainThread]: python path: C:\Users\Кирилл\AppData\Local\Programs\Python\Python39\python.exe
+[0m13:12:42.801300 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:12:42.802306 [info ] [MainThread]: Using profiles dir at C:\Users\Кирилл\.dbt
+[0m13:12:42.804301 [info ] [MainThread]: Using profiles.yml file at C:\Users\Кирилл\.dbt\profiles.yml
+[0m13:12:42.806302 [info ] [MainThread]: Using dbt_project.yml file at C:\Python projects\dbtProject\dbt_project.yml
+[0m13:12:42.809302 [info ] [MainThread]: Configuration:
+[0m13:12:42.812303 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m13:12:42.815306 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:12:42.818303 [info ] [MainThread]: Required dependencies:
+[0m13:12:42.820299 [debug] [MainThread]: Executing "git --help"
+[0m13:12:42.881300 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:12:42.883300 [debug] [MainThread]: STDERR: "b''"
+[0m13:12:42.884300 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:12:42.886300 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:12:42.887300 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:12:42.890305 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Кирилл\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:12:42.892304 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Python projects\dbtProject\dbt_project.yml> not found
+
+[0m13:12:42.896303 [debug] [MainThread]: Command `dbt debug` failed at 13:12:42.896303 after 0.31 seconds
+[0m13:12:42.900303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013BE4FFE0A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013BE62B3FA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013BE62B3C40>]}
+[0m13:12:42.902304 [debug] [MainThread]: Flushing usage events
+[0m13:12:43.853828 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:17:41.408151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206CFC8D4C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206D0F5BF10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206D0F5BCD0>]}
+
+
+============================== 13:17:41.416126 | 2ee2ace9-b91e-42b5-a358-8dd1706e5f25 ==============================
+[0m13:17:41.416126 [info ] [MainThread]: Running with dbt=1.10.6
+[0m13:17:41.418025 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Кирилл\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:17:41.462049 [info ] [MainThread]: dbt version: 1.10.6
+[0m13:17:41.465052 [info ] [MainThread]: python version: 3.9.13
+[0m13:17:41.467050 [info ] [MainThread]: python path: C:\Users\Кирилл\AppData\Local\Programs\Python\Python39\python.exe
+[0m13:17:41.469071 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:17:41.470048 [info ] [MainThread]: Using profiles dir at C:\Users\Кирилл\.dbt
+[0m13:17:41.472061 [info ] [MainThread]: Using profiles.yml file at C:\Users\Кирилл\.dbt\profiles.yml
+[0m13:17:41.474052 [info ] [MainThread]: Using dbt_project.yml file at C:\Python projects\dbtProject\dbt_project.yml
+[0m13:17:41.476053 [info ] [MainThread]: Configuration:
+[0m13:17:41.478048 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m13:17:41.482053 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:17:41.484074 [info ] [MainThread]: Required dependencies:
+[0m13:17:41.485059 [debug] [MainThread]: Executing "git --help"
+[0m13:17:41.550047 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:17:41.552047 [debug] [MainThread]: STDERR: "b''"
+[0m13:17:41.553048 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:17:41.555050 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:17:41.557051 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m13:17:41.558049 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Кирилл\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:17:41.560049 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Python projects\dbtProject\dbt_project.yml> not found
+
+[0m13:17:41.564050 [debug] [MainThread]: Command `dbt debug` failed at 13:17:41.563048 after 0.31 seconds
+[0m13:17:41.565049 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206CFC8D4C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206D0F5BC70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206D0F5BF10>]}
+[0m13:17:41.566049 [debug] [MainThread]: Flushing usage events
+[0m13:17:42.660336 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:18:12.489212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0ABD5D6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0AD02FBE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0AD02FFA0>]}
+
+
+============================== 13:18:12.497233 | 743c408d-eedd-4d95-8a78-27a5f8c5d839 ==============================
+[0m13:18:12.497233 [info ] [MainThread]: Running with dbt=1.10.6
+[0m13:18:12.498210 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'C:\\Python projects\\dbtProject\\logs', 'debug': 'False', 'profiles_dir': 'C:\\Users\\Кирилл\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:18:12.545207 [info ] [MainThread]: dbt version: 1.10.6
+[0m13:18:12.546213 [info ] [MainThread]: python version: 3.9.13
+[0m13:18:12.548214 [info ] [MainThread]: python path: C:\Users\Кирилл\AppData\Local\Programs\Python\Python39\python.exe
+[0m13:18:12.550213 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:18:12.552208 [info ] [MainThread]: Using profiles dir at C:\Users\Кирилл\.dbt
+[0m13:18:12.555210 [info ] [MainThread]: Using profiles.yml file at C:\Users\Кирилл\.dbt\profiles.yml
+[0m13:18:12.557209 [info ] [MainThread]: Using dbt_project.yml file at C:\Python projects\dbtProject\dbt_project.yml
+[0m13:18:12.762282 [info ] [MainThread]: Configuration:
+[0m13:18:12.764207 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m13:18:12.766208 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:18:12.768205 [info ] [MainThread]: Required dependencies:
+[0m13:18:12.770211 [debug] [MainThread]: Executing "git --help"
+[0m13:18:12.837209 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:18:12.839208 [debug] [MainThread]: STDERR: "b''"
+[0m13:18:12.841210 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:18:12.843209 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:18:12.845208 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:18:12.847212 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Кирилл\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:18:12.851214 [debug] [MainThread]: Command `dbt debug` failed at 13:18:12.851214 after 0.53 seconds
+[0m13:18:12.853232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0ABD5D6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0AC0CD100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0AD0B3430>]}
+[0m13:18:12.855207 [debug] [MainThread]: Flushing usage events
+[0m13:18:13.777585 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:19:50.767095 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002786648B8E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027867753280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027867753160>]}
+
+
+============================== 13:19:50.774120 | 3e414a26-8287-4829-aa37-eebc60ef5611 ==============================
+[0m13:19:50.774120 [info ] [MainThread]: Running with dbt=1.10.6
+[0m13:19:50.776096 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'C:\\Python projects\\dbtProject\\logs', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\Кирилл\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m13:19:50.821104 [info ] [MainThread]: dbt version: 1.10.6
+[0m13:19:50.823094 [info ] [MainThread]: python version: 3.9.13
+[0m13:19:50.824096 [info ] [MainThread]: python path: C:\Users\Кирилл\AppData\Local\Programs\Python\Python39\python.exe
+[0m13:19:50.826095 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:19:50.834100 [info ] [MainThread]: Using profiles dir at C:\Users\Кирилл\.dbt
+[0m13:19:50.836094 [info ] [MainThread]: Using profiles.yml file at C:\Users\Кирилл\.dbt\profiles.yml
+[0m13:19:50.837104 [info ] [MainThread]: Using dbt_project.yml file at C:\Python projects\dbtProject\dbt_project.yml
+[0m13:19:51.044120 [info ] [MainThread]: Configuration:
+[0m13:19:51.046095 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m13:19:51.047097 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:19:51.050123 [info ] [MainThread]: Required dependencies:
+[0m13:19:51.051099 [debug] [MainThread]: Executing "git --help"
+[0m13:19:51.116170 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:19:51.118167 [debug] [MainThread]: STDERR: "b''"
+[0m13:19:51.119167 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:19:51.120167 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:19:51.122167 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:19:51.124178 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'dbtProject'
+
+
+[0m13:19:51.127169 [debug] [MainThread]: Command `dbt debug` failed at 13:19:51.127169 after 0.52 seconds
+[0m13:19:51.128168 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002786648B8E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027867709C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000278677530A0>]}
+[0m13:19:51.133175 [debug] [MainThread]: Flushing usage events
+[0m13:19:52.126389 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:21:56.605293 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026E2B52F0A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026E2C7F42E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026E2C7F4130>]}
+
+
+============================== 13:21:56.612196 | 9f5f203a-d148-4faf-9835-fd4ba88cc904 ==============================
+[0m13:21:56.612196 [info ] [MainThread]: Running with dbt=1.10.6
+[0m13:21:56.614199 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Кирилл\\.dbt', 'fail_fast': 'False', 'warn_error': 'None', 'log_path': 'C:\\Python projects\\dbtProject\\logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True'}
+[0m13:21:56.659450 [info ] [MainThread]: dbt version: 1.10.6
+[0m13:21:56.661431 [info ] [MainThread]: python version: 3.9.13
+[0m13:21:56.663335 [info ] [MainThread]: python path: C:\Users\Кирилл\AppData\Local\Programs\Python\Python39\python.exe
+[0m13:21:56.664309 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:21:56.854110 [info ] [MainThread]: Using profiles dir at C:\Users\Кирилл\.dbt
+[0m13:21:56.855959 [info ] [MainThread]: Using profiles.yml file at C:\Users\Кирилл\.dbt\profiles.yml
+[0m13:21:56.856956 [info ] [MainThread]: Using dbt_project.yml file at C:\Python projects\dbtProject\dbt_project.yml
+[0m13:21:56.859869 [info ] [MainThread]: adapter type: postgres
+[0m13:21:56.862009 [info ] [MainThread]: adapter version: 1.9.0
+[0m13:21:57.063008 [info ] [MainThread]: Configuration:
+[0m13:21:57.065009 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:21:57.065986 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:21:57.067983 [info ] [MainThread]: Required dependencies:
+[0m13:21:57.070011 [debug] [MainThread]: Executing "git --help"
+[0m13:21:57.133985 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:21:57.135987 [debug] [MainThread]: STDERR: "b''"
+[0m13:21:57.137985 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:21:57.138986 [info ] [MainThread]: Connection:
+[0m13:21:57.140986 [info ] [MainThread]:   host: localhost
+[0m13:21:57.141986 [info ] [MainThread]:   port: 5432
+[0m13:21:57.143985 [info ] [MainThread]:   user: postgres
+[0m13:21:57.144982 [info ] [MainThread]:   database: mydb_first
+[0m13:21:57.146984 [info ] [MainThread]:   schema: public
+[0m13:21:57.148990 [info ] [MainThread]:   connect_timeout: 10
+[0m13:21:57.150988 [info ] [MainThread]:   role: None
+[0m13:21:57.153988 [info ] [MainThread]:   search_path: None
+[0m13:21:57.156988 [info ] [MainThread]:   keepalives_idle: 0
+[0m13:21:57.158987 [info ] [MainThread]:   sslmode: None
+[0m13:21:57.161989 [info ] [MainThread]:   sslcert: None
+[0m13:21:57.164006 [info ] [MainThread]:   sslkey: None
+[0m13:21:57.164987 [info ] [MainThread]:   sslrootcert: None
+[0m13:21:57.166986 [info ] [MainThread]:   application_name: dbt
+[0m13:21:57.168988 [info ] [MainThread]:   retries: 1
+[0m13:21:57.170995 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m13:21:57.840345 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m13:22:01.810319 [debug] [MainThread]: Using postgres connection "debug"
+[0m13:22:01.811320 [debug] [MainThread]: On debug: select 1 as id
+[0m13:22:01.812321 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:22:01.902323 [debug] [MainThread]: SQL status: SELECT 1 in 0.090 seconds
+[0m13:22:01.904323 [debug] [MainThread]: On debug: Close
+[0m13:22:01.905321 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:22:01.907303 [info ] [MainThread]: [32mAll checks passed![0m
+[0m13:22:01.910322 [debug] [MainThread]: Command `dbt debug` succeeded at 13:22:01.910322 after 5.48 seconds
+[0m13:22:01.912295 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:22:01.913321 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026E2B52F0A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026E2B9B7250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026E29347A90>]}
+[0m13:22:01.914321 [debug] [MainThread]: Flushing usage events
+[0m13:22:03.454429 [debug] [MainThread]: An error was encountered while trying to flush usage events
